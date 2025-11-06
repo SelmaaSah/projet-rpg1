@@ -18,11 +18,11 @@ Le jeu est un RPG textuel. Le but est de trouver la sortie [S] du donjon, situé
 
 ---
 
-##  Ma logique (Les concepts du cours)
+##  Ma logique 
 
 J'ai essayé d'appliquer ce qu'on a vu, surtout le polymorphisme.
 
-### 1. Le problème du "copier-coller"
+### 1. Les classes
 
 En cours, il avait été vu que `Axe`, `Bow` et `Hammer` se ressemblaiet (tous les trois avaient des damage et un price).
 Pareil pour `Monster` et `Obstacle` (tous les deux avaient des points de vies).
@@ -55,4 +55,5 @@ enir des `Monster` ou des `Obstacle` dans la même grille.
 
 **Nom, prénom** : Sahraoui Selma
 **Formation** : LP PROJET WEB
+
 **Date** : Novembre 2025
